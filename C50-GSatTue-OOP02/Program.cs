@@ -30,6 +30,16 @@
 
             #endregion
 
+            #region Question 2
+
+            //a] Shipment
+            //b] ExpressShipment
+            //c] TrackingCode
+            //d] beacause you can modifiy the base class instead of modifiying each class separately
+            //   so the code is easy to maintain.
+
+            #endregion
+
             #endregion
         }
     }
